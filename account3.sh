@@ -3,7 +3,7 @@
 # GitHub API details
 GITHUB_API_URL="https://api.github.com"
 GITHUB_OWNER="Samuelshorun"         # Replace with your GitHub organization name
-GITHUB_TOKEN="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"  # Your GitHub Personal Access Token
+GITHUB_TOKEN=""  # Your GitHub Personal Access Token
 
 # List of accounts to check
 accounts=(
